@@ -1,0 +1,10 @@
+dataset,comparison,FA@5,RA@5,SA@5
+German,TabPFN vs XGBoost (different backgrounds),0.659,0.297,0.658
+German,XGBoost vs itself (noise),0.897,0.593,0.897
+German,TabPFN vs itself (noise),0.826,0.532,0.826
+Taiwan,TabPFN vs XGBoost (different backgrounds),0.566,0.251,0.557
+Taiwan,XGBoost vs itself (noise),0.698,0.331,0.698
+Taiwan,TabPFN vs itself (noise),0.631,0.269,0.627
+GiveMeCred,TabPFN vs XGBoost (different backgrounds),0.738,0.378,0.732
+GiveMeCred,XGBoost vs itself (noise),0.794,0.515,0.794
+GiveMeCred,TabPFN vs itself (noise),0.796,0.484,0.795

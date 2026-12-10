@@ -1,0 +1,4 @@
+dataset,n,cross (same background),cross (different background),XGBoost vs itself,TabPFN vs itself,Wilcoxon p (cross < self)
+German,180,0.656,0.659,0.897,0.826,5.2e-27
+Taiwan,102,0.665,0.566,0.698,0.631,2e-12
+GiveMeCred,200,0.804,0.738,0.794,0.796,2.5e-13

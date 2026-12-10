@@ -1,0 +1,13 @@
+dataset,comparison,n,FA@3,RA@3,SA@3,FA@5,RA@5,SA@5,spearman_global,top3_overlap_global,top5_overlap_global
+German,TabPFN vs XGBoost,180,0.661,0.441,0.661,0.656,0.301,0.653,0.833,1.0,0.6
+German,XGBoost vs itself (noise),180,0.876,0.754,0.876,0.897,0.593,0.897,0.983,1.0,1.0
+German,TabPFN vs itself (noise),180,0.848,0.665,0.848,0.826,0.532,0.826,0.97,1.0,0.8
+German,XGBoost: permutation vs TreeSHAP,180,0.867,0.77,0.867,0.892,0.603,0.892,0.983,1.0,1.0
+Taiwan,TabPFN vs XGBoost,102,0.667,0.451,0.663,0.665,0.32,0.659,0.927,0.667,0.8
+Taiwan,XGBoost vs itself (noise),102,0.624,0.458,0.624,0.698,0.331,0.698,0.977,1.0,0.8
+Taiwan,TabPFN vs itself (noise),102,0.627,0.359,0.624,0.631,0.269,0.627,0.986,1.0,1.0
+Taiwan,XGBoost: permutation vs TreeSHAP,102,0.732,0.578,0.732,0.724,0.422,0.724,0.958,1.0,0.8
+GiveMeCred,TabPFN vs XGBoost,200,0.942,0.615,0.942,0.804,0.471,0.793,0.867,1.0,1.0
+GiveMeCred,XGBoost vs itself (noise),200,0.795,0.683,0.795,0.794,0.515,0.794,0.976,0.667,1.0
+GiveMeCred,TabPFN vs itself (noise),200,0.89,0.633,0.89,0.796,0.484,0.795,0.952,0.667,1.0
+GiveMeCred,XGBoost: permutation vs TreeSHAP,200,0.957,0.772,0.957,0.824,0.568,0.824,0.976,1.0,0.8

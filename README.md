@@ -37,9 +37,9 @@ shap_values/   SHAP values for every dataset (NPZ)
 
 Run the notebooks in this order:
 
-1. `notebooks/ICMI_Day1_German_Credit.ipynb`: first run on German Credit. Sets up the environment and compares XGBoost and TabPFN on one dataset.
-2. `notebooks/ICMI_Day1b_All_Datasets.ipynb`: runs both models on all three datasets with the same code (70/30 stratified split, seed 42, light XGBoost tuning, TabPFN with default settings). Writes `accuracy_table.csv`, `categorical_columns.json` and one `*_prepared.csv` file per dataset.
-3. `notebooks/ICMI_Day1c_SHAP_Agreement.ipynb`: takes the prepared files from notebook 2 as uploads, computes SHAP values for both models and the agreement statistics for RQ1 to RQ3, and makes the figures.
+1. `notebooks/1_German_Credit.ipynb`: first run on German Credit. Sets up the environment and compares XGBoost and TabPFN on one dataset.
+2. `notebooks/2_All_Datasets.ipynb`: runs both models on all three datasets with the same code (70/30 stratified split, seed 42, light XGBoost tuning, TabPFN with default settings). Writes `accuracy_table.csv`, `categorical_columns.json` and one `*_prepared.csv` file per dataset.
+3. `notebooks/3_SHAP_Agreement.ipynb`: takes the prepared files from notebook 2 as uploads, computes SHAP values for both models and the agreement statistics for RQ1 to RQ3, and makes the figures.
 
 The `*_prepared.csv` files and `categorical_columns.json` are intermediate files and are not part of the repository. Running notebook 2 creates them again.
 
@@ -60,21 +60,6 @@ TabPFN needs an access token from Prior Labs (platform.priorlabs.ai) with the Ta
 | `results/subgroup_results_fair.csv` | FA@5 inside and outside the rejected, borderline and misclassified subgroups, with Mann-Whitney p-values and a Bonferroni correction over the nine tests (RQ2). This is the data behind `fig_subgroups.png`. |
 
 Each `shap_values/shap_<dataset>.npz` file holds, for the explained test applicants: their test-set indices (`idx`), the feature names (`feats`), the true labels (`y`), both models' predicted default probabilities (`p_xgb`, `p_tab`), two permutation SHAP runs per model (`S_xgb`, `S_xgb2`, `S_tab`, `S_tab2`) and TreeSHAP values for XGBoost (`S_tree`). Load them with `numpy.load(path, allow_pickle=True)`.
-
-## Citation
-
-Paper submitted to IEEE ICMI 2027.
-
-Momina Muzafar and Malik Shahzain. "Do TabPFN and XGBoost Agree on Why? Explanation Agreement Between a Tabular Foundation Model and Gradient Boosting in Credit Scoring." Submitted to IEEE ICMI 2027.
-
-```bibtex
-@unpublished{muzafar2027tabpfn,
-  author = {Muzafar, Momina and Shahzain, Malik},
-  title  = {Do TabPFN and XGBoost Agree on Why? Explanation Agreement Between a Tabular Foundation Model and Gradient Boosting in Credit Scoring},
-  note   = {Submitted to IEEE ICMI 2027},
-  year   = {2027}
-}
-```
 
 ## License
 
